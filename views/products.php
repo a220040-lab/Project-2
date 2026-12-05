@@ -34,16 +34,28 @@ ob_start();
                 <?php endif; ?>
 
                 <div class="col-md-3">
-                    <label for="pid" class="form-label">Product ID <span class="text-danger" aria-hidden="true">*</span></label>
-                    <input name="product_num" id="pid" type="text" class="form-control" placeholder="Enter Product ID" value="<?php echo isset($aproduct) ? htmlspecialchars($aproduct['fld_product_num']) : ''; ?>" required>
+                    <label for="pid" class="form-label">
+                        Product ID <span class="text-danger" aria-hidden="true">*</span>
+                    </label>
+                    <input name="product_num" id="pid" type="text" 
+                           class="form-control" placeholder="Enter Product ID" 
+                           value="<?php echo isset($aproduct) ? htmlspecialchars($aproduct['fld_product_num']) : ''; ?>" required>
                 </div>
                 <div class="col-md-3">
-                    <label for="name" class="form-label">Name <span class="text-danger" aria-hidden="true">*</span></label>
-                    <input name="product_name" id="name" type="text" class="form-control" placeholder="Enter Product Name" value="<?php echo isset($aproduct) ? htmlspecialchars($aproduct['fld_product_name']) : ''; ?>" required>
+                    <label for="name" class="form-label">
+                        Name <span class="text-danger" aria-hidden="true">*</span>
+                    </label>
+                    <input name="product_name" id="name" type="text" 
+                           class="form-control" placeholder="Enter Product Name" 
+                           value="<?php echo isset($aproduct) ? htmlspecialchars($aproduct['fld_product_name']) : ''; ?>" required>
                 </div>
                 <div class="col-md-3">
-                    <label for="price" class="form-label">Price <span class="text-danger" aria-hidden="true">*</span></label>
-                    <input name="product_price" id="price" type="number" class="form-control" placeholder="Enter Price" value="<?php echo isset($aproduct) ? htmlspecialchars($aproduct['fld_product_price']) : ''; ?>" required min="0" step="0.01">
+                    <label for="price" class="form-label">
+                        Price <span class="text-danger" aria-hidden="true">*</span>
+                    </label>
+                    <input name="product_price" id="price" type="number" 
+                           class="form-control" placeholder="Enter Price" 
+                           value="<?php echo isset($aproduct) ? htmlspecialchars($aproduct['fld_product_price']) : ''; ?>" required min="0" step="0.01">
                 </div>
                 <div class="col-md-3">
                     <label for="brand" class="form-label">
